@@ -2,7 +2,7 @@
 
 ## GPS location fetching, geotagging, distance measuring, and route drawing
 
-Perhaps the largest value added by to scavenger hunt management by Treasure is the ability to tag event points on a map and trigger actions when users reach these points. This is facilitated through external APIs in the following specific ways:
+Perhaps Treasure's single largest scavenger hunt management value-add is the ability to tag event points on a map and trigger actions when users reach these points. This is facilitated through external APIs in the following specific ways:
 
 1. Event points are placed by an event planner as markers on a map using [Google Maps API](https://developers.google.com/maps/documentation).
 2. A fetch to the [Google Directions and Google Directions Renderer APIs](https://developers.google.com/maps/documentation/javascript/directions) paints a line depicting a route from one point to the next and calculates the distance and estimated walking travel time. Total event distance and duration are calculated and made visible to the planner and participants.
