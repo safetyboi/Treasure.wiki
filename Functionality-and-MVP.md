@@ -1,4 +1,4 @@
-## Functionality and MVP
+## Feature
 
 * Users will be able to create a scavenger hunt that other users can subscribe to
    * Full CRUD functionality
@@ -10,3 +10,8 @@
   They will get feedback as to whether they are allowed to move on to the next point based on their submission
 * When a scavenger hunt is played in 'real' mode. Users will be able to submit their GPS coordinates to see if they have made it to the 
   correct location
+
+## Bonus Feature
+
+* An event create can log supplies with their prices at each scavenger hunt location when creating the event.
+   * A master list of all the supplies and total price with be available to the creator
