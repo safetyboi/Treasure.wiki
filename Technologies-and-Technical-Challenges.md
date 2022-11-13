@@ -1,1 +1,11 @@
-Technologies and Technical Challenges
+# Technologies and Technical Challenges
+
+## GPS location fetching, geotagging, distance measuring, and route drawing
+
+Perhaps the largest value added by to scavenger hunt management by Treasure is the ability to tag event points on a map and trigger actions when users reach these points. This is facilitated through external APIs in the following specific ways:
+
+1. Event points are placed by an event planner as markers on a map using [Google Maps API](https://developers.google.com/maps/documentation).
+2. A fetch to the [Google Directions and Google Directions Renderer APIs](https://developers.google.com/maps/documentation/javascript/directions) paints a line depicting a route from one point to the next and calculates the distance and estimated walking travel time. Total event distance and duration are calculated and made visible to the planner and participants.
+3. During the event, event participants' current locations are queried every 30 seconds using the [navigator.geolocation JavaScript API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API/Using_the_Geolocation_API). Participants' may view their own positions, while planners may view each participant location. 
+4. Distances between participants and event points are [calculated using the Haversine function.](https://cloud.google.com/blog/products/maps-platform/how-calculate-distances-map-maps-javascript-api)
+5. These distances are compared with a radius set by the event planner. This comparison is used as the conditional for triggering event actions in the app. 
