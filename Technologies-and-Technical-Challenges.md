@@ -9,3 +9,9 @@ Perhaps Treasure's single largest scavenger hunt management value-add is the abi
 3. During the event, event participants' current locations are queried every 30 seconds using the [navigator.geolocation JavaScript API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API/Using_the_Geolocation_API). Participants' may view their own positions, while planners may view each participant location. 
 4. Distances between participants and event points are [calculated using the Haversine function.](https://cloud.google.com/blog/products/maps-platform/how-calculate-distances-map-maps-javascript-api)
 5. These distances are compared with a radius set by the event planner. This comparison is used as the conditional for triggering event actions in the app. 
+
+
+## Frontend: Intuitive, and fast development
+The goal for Treasure's front-end is to make a sleek and intuitive interface in a rapid development cycle. This can be achieved by increasing code reuse across platform by using the technology below:
+1. React/Redux: helps to create UI that can be reused across platform
+2. React Bootstrap: minimalize the redundancy to style common components (e.g. button, navigation, modal) and allows creating sleek UI in a shorter time.
