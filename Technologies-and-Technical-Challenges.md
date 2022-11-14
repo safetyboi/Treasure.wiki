@@ -1,5 +1,15 @@
 # Technologies and Technical Challenges
 
+## Backend
+
+Treasure is built with the MERN stack, allowing for the utilization of Node, Express, and MongoDB to create backend of the platform.
+
+Treasure's back-end HTTP API constantly updates during each scavenger hunt for each player. It will house the information of every event, every player, which event each player is subscribed to, and the progress of each player in the event they are participating in. This requires the database to respond seamlessly to nearly every front-end input. The requirements to meet this challenge can be achieved with a noSQL database, but will need:
+
+  * Clear and deliberate organization of the backend models
+  * An comprehensive understanding of the backend organization by the frontend developers
+  * Extensive trial and error of each frontend component's communication with the backend
+
 ## GPS location fetching, geotagging, distance measuring, and route drawing
 
 Perhaps Treasure's single largest scavenger hunt management value-add is the ability to tag event points on a map and trigger actions when users reach these points. This is facilitated through external APIs in the following specific ways:
