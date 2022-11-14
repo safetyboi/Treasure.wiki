@@ -13,5 +13,5 @@ Perhaps Treasure's single largest scavenger hunt management value-add is the abi
 
 ## Frontend: Intuitive, and fast development
 The goal for Treasure's front-end is to make a sleek and intuitive interface in a rapid development cycle. This can be achieved by increasing code reuse across platform by using the technology below:
-1. React/Redux: helps to create UI that can be reused across platform
-2. React Bootstrap: minimalize the redundancy to style common components (e.g. button, navigation, modal) and allows creating sleek UI in a shorter time.
+1. [React/Redux](https://react-redux.js.org/introduction/getting-started): helps to create UI that can be reused across platform
+2. [React Bootstrap](https://react-bootstrap.github.io/): minimalize the redundancy to style common components (e.g. button, navigation, modal) and allows creating sleek UI in a shorter time.
